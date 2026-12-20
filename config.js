@@ -12,8 +12,8 @@ window.HUB = {
   inputApiUrl: "https://script.google.com/macros/s/AKfycbzYIqd6T0uieQwtqOtlfyfOX0boRoioEwqZyDILVB1Y4BVMEDi9ZhZTGVR81y7LHtGa/exec",                // the Apps Script web app address ending in /exec (see INPUT-APP-SETUP.md). The deadline is read from the script.
   inputFormUrl: "",               // Google Form > Send > link
   inputFormEmbed: "",             // Google Form > Send > <> embed: only the src address (ends ?embedded=true). Optional.
-  interestFormUrl: "",
-  interestFormEmbed: "",
+  interestFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSembhbkiwLhaNTvZsntul_05ABsKajRB7XFT6QzhhwE7zSdhg/viewform",
+  interestFormEmbed: "https://docs.google.com/forms/d/e/1FAIpQLSembhbkiwLhaNTvZsntul_05ABsKajRB7XFT6QzhhwE7zSdhg/viewform?embedded=true",
   homeCalendarEmbed: "",
 
   // Edit freely. Short, plain, true. Only list what has actually happened.
