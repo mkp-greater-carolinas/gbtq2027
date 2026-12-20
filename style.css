@@ -51,3 +51,16 @@ textarea,input[type=text],input[type=email]{width:100%;font:inherit;padding:.6re
 .thanks{background:#fff;border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:8px;padding:1rem 1.5rem}
 button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}
 button.btn:disabled{opacity:.6;cursor:wait}
+
+/* install bar */
+.installbar{max-width:980px;margin:1rem auto 0;padding:0 1.25rem}
+.installbar summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;justify-content:space-between;background:#fff8e1;border:1px solid #ecd9a0;border-left:6px solid var(--gold);border-radius:8px;padding:.8rem 1rem;font-weight:700;color:var(--ink)}
+.installbar summary::-webkit-details-marker{display:none}
+.installbar .ib-go{background:var(--blue);color:#fff;border-radius:999px;padding:.45rem 1rem;white-space:nowrap}
+.installbar[open] .ib-go::after{content:" (close)"}
+.installbar .ib-body{background:#fff;border:1px solid var(--line);border-radius:8px;margin-top:.5rem;padding:1rem 1.25rem 1.25rem;font-size:1.1rem;line-height:1.55}
+.installbar select{display:block;width:100%;max-width:26rem;margin:.4rem 0 1rem;padding:.7rem;font:inherit;font-size:1.1rem;border:2px solid var(--blue);border-radius:8px;background:#fff}
+.installbar h3{margin:.25rem 0 .5rem;color:var(--maroon)}
+.installbar .ibsteps{padding-left:1.4rem;margin:0 0 1rem}
+.installbar .ibsteps li{margin:.7rem 0}
+.installbar .btn[hidden]{display:none}
