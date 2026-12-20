@@ -26,7 +26,7 @@
       '<fieldset><legend>How are you connected?</legend>'+radios("connection",s.choices.connection)+'</fieldset>'+
       '<fieldset><legend>How do you feel about GCA hosting a GBTQ NWTA in August?</legend>'+radios("support",s.choices.support)+'</fieldset>'+
       topics.slice(0,keys.length).map(function(t,i){return '<div class="field"><label for="'+keys[i]+'"><b>'+esc(t.name)+'.</b> '+esc(t.desc)+'</label><textarea id="'+keys[i]+'" maxlength="2000" rows="4"></textarea></div>';}).join("")+
-      '<fieldset><legend>Which roles would you like to hear more about?</legend><p class="hint">Interest in a role does not appoint you. Roles are confirmed through the planning checklist, in the open, after input.</p>'+checks("roles",s.choices.roles)+'<p class="hint" id="rolehint" hidden>To hear about a role, add your email below.</p></fieldset>'+
+      '<fieldset><legend>Which roles would you like to hear more about?</legend>'+checks("roles",s.choices.roles)+'<p class="hint" id="rolehint" hidden>To hear about a role, add your email below.</p></fieldset>'+
       '<div class="field"><label for="questions"><b>Questions for the Council.</b> Anything you want answered.</label><textarea id="questions" maxlength="2000" rows="3"></textarea></div>'+
       '<fieldset><legend>If you would like a reply, or to hear about a role</legend><p class="hint">Leave these blank to stay anonymous.</p>'+
       '<div class="field"><label for="name">Your name</label><input id="name" type="text" maxlength="60" autocomplete="name"></div>'+

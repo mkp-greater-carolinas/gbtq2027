@@ -20,7 +20,7 @@
   // header: logo + nav
   var pages=[["index.html","Home"],["input.html","Share your input"],["process.html","How we're planning"]];
   if(H.showInterest) pages.push(["interest.html","I'm interested"]);
-  pages.push(["team.html","Planning team"]);
+  pages.push(["team.html","Planning Toolbox"]);
   var cur=(location.pathname.split("/").pop()||"index.html");
   put("nav",pages.map(function(p){return '<a href="'+p[0]+'"'+(p[0]===cur?' class="here" aria-current="page"':'')+'>'+p[1]+'</a>';}).join(""));
   var logo=$("logo"); if(logo){logo.onerror=function(){logo.remove();};}

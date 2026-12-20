@@ -31,7 +31,7 @@ window.PROCESS = {
     { group: "Communication", items: ["Email announcements to Areas and V-Groups", "Social media and digital outreach", "Outreach to the community", "Coordination with MKP USA", "Press and outside communications"] },
     { group: "If the numbers don't work out", items: ["Profit split", "Who covers a loss", "Final financial reconciliation timeline", "Reserve fund contribution"] }
   ],
-  goNoGoNote: "Under review. MKP USA recommends this check 7 to 9 months out. In the same timeline, enrollment launches 4 to 6 months out, staff recruitment 5 to 7, and PIT sessions 3 to 4. So several of these questions cannot be answered yet at the recommended date. We are discussing when this check should happen and what it should ask. Tell us what you think.",
+  goNoGoNote: "Under review. MKP USA recommends this check 7 to 9 months out. In the same timeline, enrollment launches 4 to 6 months out, staff recruitment 5 to 7, and PIT sessions 3 to 4, and earlier weekends saw most sign-ups in the last couple of months. One approach discussed: treat 7 to 9 months as planning lead time, not a cancellation deadline. Tell us what you think.",
   goNoGo: [
     "Minimum enrollment met, or on track to be met",
     "Site confirmed and contract signed",
@@ -43,7 +43,7 @@ window.PROCESS = {
   ],
   roles: {
     area: ["Holds the money and the official budget", "Signs the site contract", "Handles MKP USA submissions, insurance and reporting", "Names an Area contact (usually the Area Administrator)"],
-    constituency: ["Leads enrollment and outreach to the community it serves", "Recommends staff", "Helps with PIT and homecoming", "Names a constituency contact"],
+    constituency: ["Leads enrollment and outreach to the community it serves", "Recommends staff", "Helps with homecomings", "Helps plan out-of-area PIT support", "Names a constituency contact"],
     champion: "MKP USA also describes an event champion: the voice and face of the training, working closely with Area administration."
   }
 };

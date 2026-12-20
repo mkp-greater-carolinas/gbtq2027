@@ -13,10 +13,10 @@ background:linear-gradient(90deg,#E40303 0 16.66%,#FF8C00 16.66% 33.33%,#FFED00 
 .brand img{height:44px;background:#fff;padding:4px 8px;border-radius:6px}
 header h1{margin:.5rem 0 .15rem;font-size:1.9rem;font-weight:800}
 header p{margin:0 0 .75rem;opacity:.95}
-nav{display:flex;gap:.25rem;flex-wrap:wrap;margin-top:.5rem}
-nav a{color:#fff;text-decoration:none;font-weight:600;padding:.6rem .9rem;border-radius:8px 8px 0 0}
-nav a:hover{background:rgba(255,255,255,.15)}
-nav a.here{background:var(--bg);color:var(--blue)}
+nav{display:flex;gap:.5rem;flex-wrap:wrap;margin:.6rem 0 1rem}
+nav a{color:#fff;text-decoration:none;font-weight:600;padding:.5rem 1rem;border-radius:999px;border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.1);min-height:2.75rem;box-sizing:border-box;display:inline-flex;align-items:center}
+nav a:hover{background:rgba(255,255,255,.25)}
+nav a.here{background:#fff;color:var(--blue);border-color:#fff}
 main{max-width:980px;margin:0 auto;padding:1.5rem 1.25rem 3rem}
 h2{margin:2.2rem 0 .75rem;font-size:1.35rem;color:var(--maroon)}
 h3{margin:0;font-size:1.05rem}
