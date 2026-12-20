@@ -1,15 +1,15 @@
 // ONE place to edit for links, dates and wording. Leave a url as "" and the card shows "link coming".
 window.HUB = {
   eventName: "GBTQ NWTA Weekend",
-  status: "In planning. A period of input is open.",
-  when: "August 2027 (exact dates to be confirmed)",
+  status: "In planning. The GBTQ Council has given its support.",
+  when: "August 27-29 2027",
   where: "Camp Talisman, Zirconia, NC",
-  eventDate: "2027-08-01",        // approximate is fine; set the real start date when known (YYYY-MM-DD). Drives the timeline on "How we're planning".
-  contactEmail: "",               // the one shared address for this event
+  eventDate: "2027-08-27",        // approximate is fine; set the real start date when known (YYYY-MM-DD). Drives the timeline on "How we're planning".
+  contactEmail: "greatercarolinas@mkpusa.org",               // the one shared address for this event
   inputDeadline: "January 8",     // shown until the script answers; the script (CLOSES_ON in Code.gs) is the real source
-  showInterest: false,            // set true when the Council is ready for the public "I'm interested" sign-up page
+  showInterest: true,            // set true when the Council is ready for the public "I'm interested" sign-up page
 
-  inputApiUrl: "",                // the Apps Script web app address ending in /exec (see INPUT-APP-SETUP.md). The deadline is read from the script.
+  inputApiUrl: "https://script.google.com/macros/s/AKfycbzYIqd6T0uieQwtqOtlfyfOX0boRoioEwqZyDILVB1Y4BVMEDi9ZhZTGVR81y7LHtGa/exec",                // the Apps Script web app address ending in /exec (see INPUT-APP-SETUP.md). The deadline is read from the script.
   inputFormUrl: "",               // Google Form > Send > link
   inputFormEmbed: "",             // Google Form > Send > <> embed: only the src address (ends ?embedded=true). Optional.
   interestFormUrl: "",
@@ -18,13 +18,15 @@ window.HUB = {
 
   // Edit freely. Short, plain, true. Only list what has actually happened.
   whereWeAre: [
-    "August is on the MKP calendar.",
-    "We are identifying an event champion.",
-    "The GBTQ Council is being asked for input before any roles are confirmed.",
-    "We are following MKP USA's Specialized NWTA planning checklist, step by step."
-  ],
+  "The GBTQ Council gave consensus support on December 19 for Greater Carolinas to host this weekend.",
+  "It is set for August 27, 2027 at Camp Talisman.",
+  "Staff applications are open on MKP Connect.",
+  "Still open: leadership, the budget and the program itself. Your input shapes them.",
+  "We are using MKP USA's planning agreement as our default, changing only what does not fit, in the open."
+],
 
   tools: [
+    { name: "Staff applications (MKP Connect)", desc: "Apply to staff the weekend.", url: "https://mkpconnect.org/civicrm/event/register?reset=1&id=95931" },
     { name: "Event calendar", desc: "Every meeting, deadline and work session for this event.", url: "" },
     { name: "Meeting finder (MKP Meet)", desc: "Find a time that works for the group, or pick dates for a training.", url: "https://mkp-greater-carolinas.github.io/meet/" },
     { name: "Team email hub", desc: "One address to reach the planning team. Replies stay in one thread.", url: "" }
