@@ -27,22 +27,21 @@ window.HUB = {
 
   tools: [
     { name: "Staff applications (MKP Connect)", desc: "Apply to staff the weekend.", url: "https://mkpconnect.org/civicrm/event/register?reset=1&id=95931" },
-    { name: "Event calendar", desc: "Every meeting, deadline and work session for this event.", url: "" },
+    { name: "Event calendar", desc: "Every meeting, deadline and work session for this event.", url: "https://calendar.google.com/calendar/embed?src=c_a48bee8c6b494d1407342d82ba399e87b61799a86d586820379ff4cd0e2db321%40group.calendar.google.com&ctz=America%2FNew_York" },
     { name: "Meeting finder (MKP Meet)", desc: "Find a time that works for the group, or pick dates for a training.", url: "https://mkp-greater-carolinas.github.io/meet/" },
-    { name: "Team email hub", desc: "One address to reach the planning team. Replies stay in one thread.", url: "" }
+    { name: "Team email hub", desc: "All email to the weekend listserv in one place.", url: "" }
   ],
 
   references: [
-    { name: "Specialized NWTA Planner & MOU (Feb 2026)", desc: "MKP USA's planning agreement between the Area and the constituency.", url: "" },
-    { name: "Specialized NWTAs in the US (Aug 2024)", desc: "MKP USA's overview: who does what, and the kinds of specialized NWTA.", url: "" }
+    { name: "Specialized NWTA Planner & MOU (Feb 2026)", desc: "MKP USA's planning agreement between the Area and the constituency.", url: "https://mkpconnect.org/sites/default/files/Specialized%20NWTA%20Planner%20and%20MOU.pdf" },
+    { name: "Specialized NWTAs in the US (Aug 2024)", desc: "MKP USA's overview: who does what, and the kinds of specialized NWTA.", url: "https://mkpconnect.org/sites/default/files/Specialized%20NWTAs%20in%20the%20US.pdf" }
   ],
 
   folders: [
-    { name: "Start here", desc: "Plain-language overview, who's who, decisions so far.", url: "" },
     { name: "Venue & logistics", desc: "Camp Talisman contract, site questions, cost model.", url: "" },
     { name: "Budget & registration", desc: "Pricing, scholarships, sign-ups.", url: "" },
-    { name: "Staff & roles", desc: "Who is doing what, training, schedules.", url: "" },
-    { name: "Food & kitchen", desc: "Menus, shopping lists, crew.", url: "" },
+    { name: "Staff & roles", desc: "Who is doing what, training, schedules.", url: "https://mkpconnect.org/event/greater-carolinas-august-2027-nwta" },
+    { name: "MOS", desc: "Men of Service: menus, shopping lists, crew.", url: "" },
     { name: "Council & approvals", desc: "GBTQ Council notes and sign-offs.", url: "" },
     { name: "Outreach & communications", desc: "Drafts, flyers, announcements.", url: "" }
   ],
