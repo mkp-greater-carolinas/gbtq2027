@@ -47,11 +47,16 @@
       var body={connection:pick("connection"),support:pick("support"),roles:roles(),questions:v("questions"),
         name:v("name"),email:v("email"),website:v("website")};
       keys.forEach(function(k){body[k]=v(k);});
-      fetch(H.inputApiUrl,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(body)})
+      var ctl=("AbortController" in window)?new AbortController():null, late=false;
+      var timer=setTimeout(function(){late=true; if(ctl) ctl.abort();},30000);
+      fetch(H.inputApiUrl,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(body),signal:ctl?ctl.signal:undefined})
         .then(function(r){return r.json();})
-        .then(function(j){if(!j.ok){var e=new Error(j.error);e.server=true;throw e;} thanks(j.data,s);})
+        .then(function(j){clearTimeout(timer); if(!j.ok){var e=new Error(j.error);e.server=true;throw e;} thanks(j.data,s);})
         .catch(function(e){
-          msg.textContent=e.server?e.message:"We could not send that. Your words are still here. Please try again.";
+          clearTimeout(timer);
+          var alt=H.contactEmail?" Or email it to "+H.contactEmail+".":"";
+          msg.textContent=e.server?e.message:(late?"That is taking longer than it should, so we stopped it. Your words are still here. Please try again."+alt
+            :"We could not send that. Your words are still here. Please try again."+alt);
           btn.disabled=false;
         });
     });
