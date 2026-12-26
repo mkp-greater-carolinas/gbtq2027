@@ -1,11 +1,12 @@
 // ONE place to edit for links, dates and wording. Leave a url as "" and the card shows "link coming".
 window.HUB = {
-  eventName: "GBTQ NWTA Weekend",
+  eventName: "GBTQ NWTA",
   status: "In planning. The GBTQ Council has given its support.",
   when: "August 27-29 2027",
   where: "Camp Talisman, Zirconia, NC",
   eventDate: "2027-08-27",        // approximate is fine; set the real start date when known (YYYY-MM-DD). Drives the timeline on "How we're planning".
   contactEmail: "greatercarolinas@mkpusa.org",               // the one shared address for this event
+  boardAddress: "gc-aug2027-nwta@mkpconnect.org",            // the planning email list. Turns on the Conversations tab.
   inputDeadline: "January 8",     // shown until the script answers; the script (CLOSES_ON in Code.gs) is the real source
   showInterest: true,            // set true when the Council is ready for the public "I'm interested" sign-up page
 
