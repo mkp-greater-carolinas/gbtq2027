@@ -35,7 +35,7 @@
       '<button class="btn" id="send" type="submit">Send my input</button> <span id="msg" role="status" aria-live="polite"></span></form>';
     root.innerHTML=html;
     var form=document.getElementById("gform"), msg=document.getElementById("msg"), btn=document.getElementById("send");
-    function v(id){return document.getElementById(id).value;}
+    function v(id){var e=document.getElementById(id);return e?e.value:"";}
     function pick(name){var e=form.querySelector('input[name="'+name+'"]:checked');return e?e.value:"";}
     function roles(){return Array.prototype.map.call(form.querySelectorAll('input[name="roles"]:checked'),function(e){return e.value;});}
     function hint(){var wants=roles().filter(function(r){return r!=="Not at this time";}).length>0;
@@ -43,10 +43,11 @@
     form.addEventListener("change",hint); form.addEventListener("input",hint);
 
     form.addEventListener("submit",function(ev){
-      ev.preventDefault(); btn.disabled=true; msg.textContent="Sending...";
+      ev.preventDefault();
       var body={connection:pick("connection"),support:pick("support"),roles:roles(),questions:v("questions"),
         name:v("name"),email:v("email"),website:v("website")};
       keys.forEach(function(k){body[k]=v(k);});
+      btn.disabled=true; msg.textContent="Sending...";
       var ctl=("AbortController" in window)?new AbortController():null, late=false;
       var timer=setTimeout(function(){late=true; if(ctl) ctl.abort();},30000);
       fetch(H.inputApiUrl,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(body),signal:ctl?ctl.signal:undefined})
