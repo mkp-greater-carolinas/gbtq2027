@@ -19,6 +19,7 @@
 
   // header: logo + nav
   var pages=[["index.html","Home"],["input.html","Share your input"],["process.html","How we're planning"]];
+  if(H.boardAddress&&H.inputApiUrl) pages.splice(2,0,["board.html","Conversations"]);
   if(H.showInterest) pages.push(["interest.html","I'm interested"]);
   pages.push(["team.html","Planning Toolbox"]);
   var cur=(location.pathname.split("/").pop()||"index.html");

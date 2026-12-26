@@ -64,3 +64,14 @@ button.btn:disabled{opacity:.6;cursor:wait}
 .installbar .ibsteps{padding-left:1.4rem;margin:0 0 1rem}
 .installbar .ibsteps li{margin:.7rem 0}
 .installbar .btn[hidden]{display:none}
+
+/* conversation board */
+.thread{display:block;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-left:6px solid var(--blue);border-radius:8px;padding:.8rem 1rem;margin:.7rem 0}
+.thread:hover{border-left-color:var(--gold);box-shadow:0 1px 6px rgba(0,0,0,.08)}
+.thread .t-sub{display:block;font-weight:700;font-size:1.1rem;color:var(--blue)}
+.thread .t-first{display:block;margin:.25rem 0;color:var(--ink)}
+.t-meta{display:block;font-size:.9rem;color:var(--muted)}
+.msg{background:#fff;border:1px solid var(--line);border-radius:8px;padding:.8rem 1rem;margin:.7rem 0}
+.msg .m-head{display:flex;flex-wrap:wrap;gap:.25rem .75rem;justify-content:space-between;margin-bottom:.4rem}
+.msg .m-head span{color:var(--muted);font-size:.9rem}
+.msg .m-body{line-height:1.55;overflow-wrap:anywhere}
