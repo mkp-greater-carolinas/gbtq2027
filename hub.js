@@ -68,6 +68,7 @@
 /* "Put this on your phone or computer" bar, shown at the top of every page */
 (function(){
   try{ if(window.matchMedia("(display-mode: standalone)").matches||window.navigator.standalone) return; }catch(e){}
+  var here=location.pathname.split("/").pop(); if(here&&here!=="index.html") return;   // home page only
   var main=document.querySelector("main"); if(!main) return;
 
   var STEPS={
@@ -110,7 +111,7 @@
     Object.keys(STEPS).map(function(k){return '<option value="'+k+'"'+(k===pick?' selected':'')+'>'+STEPS[k].label+'</option>';}).join("");
 
   var box=document.createElement("details"); box.className="installbar";
-  box.innerHTML='<summary><span class="ib-title">Keep this close: put it on your phone or computer, like an app</span><span class="ib-go">Show me how</span></summary>'+
+  box.innerHTML='<summary><span class="ib-title">Access this from anywhere. Put it on your phone or computer like an app.</span><span class="ib-go">Show me how</span></summary>'+
     '<div class="ib-body"><p>It takes about one minute, it is free, and you do not need to download anything from an app store. After that you tap one picture on your screen and you are here.</p>'+
     '<button type="button" class="btn" id="ibnow" hidden>Install now</button>'+
     '<label for="ibpick"><b>What are you using right now?</b></label>'+
